@@ -45,7 +45,7 @@
                 "coffee drinking ☕️"
               ]
             },
-            "content": "\n# i bi dr tobi, freut mi di kennezlehre! ☺️\n\n![tobias hinderling am arbeitsplatz](tobi_workplace.webp)\n\nIch bin passionierter Frontend-Entwickler und UX/UI-Designer mit einem Flair für pragmatische Lösungen.\n\n> Mein Motto: KISS - Keep it Simple Stupid\n\nIch versuche möglichst schlanke, wartungsfreie Lösungen zu erarbeiten.\n\nDabei setze ich auf AI - aber nur wo es Sinn ergibt!\n"
+            "content": "\n# i bi dr tobi, freut mi di kennezlehre! ☺️\n\n![tobias hinderling am arbeitsplatz](tobi_workplace.webp)\n\nIch bin passionierter Frontend-Entwickler und UX/UI-Designer mit einem Flair für pragmatische Lösungen.\n\n> Mein Motto: KISS - Keep it Simple Stupid\n\nIch versuche möglichst schlanke, wartungsfreie Lösungen zu erarbeiten.\n\nDabei setze ich auf AI - aber nur, wo es Sinn ergibt!\n"
           }
         }
       },
@@ -57,7 +57,7 @@
             "frontmatter": {
               "outdoor": [
                 "🎿 backcountry skiing",
-                "🛶 white-water-kajak",
+                "🛶 white-water-kayak",
                 "⛰️ hiking",
                 "🏕️ camping",
                 "etc."
@@ -87,7 +87,7 @@
                 "🐧 linux & open-source"
               ]
             },
-            "content": "\n# viele interessen, sowohl drinnen, als auch draussen! ☺️\n\n## Indoor\n\nWenn ich gerade nicht am Arbeiten bin, sitze ich dennoch manchmal am Computer und nerde etwas herum, indem ich z.B. eine neue Linux-Distribution ausprobiere...\n\nOder mein Daten nach und nach aus der US-Cloud nach Europa migriere um die Kontrolle über meine Daten zurückzuerhalten...\n\nMal entwickle ich auch ein Tool, oder eine Webseite wie diese hier.\n\nMal mit, mal ohne AI, wie ich gerde Lust habe.\n\n## Outdoor\n\nBei schönem Wetter ziehts mich dann aber auch mal nach draussen, z.B. auf eienen Gipfel in der Schweiz. Ganz egal ob Sommer oder Winter.\n\n![alt text](<Schneeweekend Collage.jpg>)\n\nWasser ist dabei voll und ganz mein Element. Ob gefroren mit den Ski oder flüssig mit dem Kajak, da fühl ich mich einfach wohl!\n"
+            "content": "\n# viele interessen, sowohl drinnen als auch draussen! ☺️\n\n## Indoor\n\nWenn ich gerade nicht am Arbeiten bin, sitze ich dennoch manchmal am Computer und nerde etwas herum, indem ich z.B. eine neue Linux-Distribution ausprobiere...\n\nOder meine Daten nach und nach aus der US-Cloud nach Europa migriere, um die Kontrolle über meine Daten zurückzuerhalten...\n\nMal entwickle ich auch ein Tool oder eine Webseite wie diese hier.\n\nMal mit, mal ohne AI, wie ich gerade Lust habe.\n\n## Outdoor\n\nBei schönem Wetter ziehts mich dann aber auch mal nach draussen, z.B. auf einen Gipfel in der Schweiz. Ganz egal, ob Sommer oder Winter.\n\n![alt text](<Schneeweekend Collage.jpg>)\n\nWasser ist dabei voll und ganz mein Element. Ob gefroren mit den Ski oder flüssig mit dem Kajak, da fühl ich mich einfach wohl!\n"
           }
         }
       }
@@ -425,7 +425,7 @@
                 "link": "https://www.agfar.ch"
               }
             },
-            "content": "\n# Agfar AG\n\nFür die AGFAR (AG für Automation und Robotik) durfte ich einen neuen Webauftritt gestalten und umsetzen.\n\nDabei sollte die technische DNA der Firma auf der Webseite sichtbar sein.\n\n![Startseite AGFAR AG](agfar.png)\n\nAls grösste Schwierigkeit erwies sich, die vielen Komplexen Inhalte auf der Webseite so zu strukturieren, dass sie zum einen gefunden, aber auch verstanden werden.\n\n![Pink Lady - Die Agfar-Juckebox](<pink lady.png>)\n"
+            "content": "\n# Agfar AG\n\nFür die AGFAR (AG für Automation und Robotik) durfte ich einen neuen Webauftritt gestalten und umsetzen.\n\nDabei sollte die technische DNA der Firma auf der Webseite sichtbar sein.\n\n![Startseite AGFAR AG](agfar.png)\n\nAls grösste Schwierigkeit erwies sich, die vielen komplexen Inhalte auf der Webseite so zu strukturieren, dass sie zum einen gefunden, aber auch verstanden werden.\n\n![Pink Lady - Die Agfar-Jukebox](<pink lady.png>)\n"
           }
         }
       },
@@ -508,7 +508,7 @@
                 "link": "https://www.openairambielersee.ch"
               }
             },
-            "content": "\n# Openair am Bielersee\n\nThe somewhat different website - for the somewhat different openair festival.\n\nThe Openair am Bielersee is deliberately different:\n\n- Stage made of wood\n- Actually everything made of wood\n- No sponsors\n- Family atmosphere\n\nFor over 30 years, this somewhat different openair has thrilled its visitors and is regularly sold out.\n\nWe wanted to implement this spirit as a website. Thus the idea was born to give the website a stage.\n\n![homepage openair am bielersee](openair_am_bielersee.png)\n\nThis is what the openair looks like in real life!\n\n![Openair at night](openair_nacht.jpg)\n"
+            "content": "\n# Openair am Bielersee\n\nThe somewhat different website - for the somewhat different open-air festival.\n\nThe Openair am Bielersee is deliberately different:\n\n- Stage made of wood\n- Actually everything made of wood\n- No sponsors\n- Family atmosphere\n\nFor over 30 years, this somewhat different open-air festival has thrilled its visitors and is regularly sold out.\n\nWe wanted to implement this spirit as a website. Thus the idea was born to give the website a stage.\n\n![homepage openair am bielersee](openair_am_bielersee.png)\n\nThis is what the open-air festival looks like in real life!\n\n![Openair at night](openair_nacht.jpg)\n"
           },
           "de": {
             "frontmatter": {
@@ -533,7 +533,7 @@
                 "link": "https://www.openairambielersee.ch"
               }
             },
-            "content": "\n# Openair am Bielersee\n\nDie etwas andere Webseite - für das etwas andere Openair.\n\nDas Openair am Bielersee ist bewusst anders:\n\n- Bühne aus Holze\n- Eigentlich alles aus Holz\n- Keine Sponsoren\n- Familiäre Atmosphäre\n\nSeit über 30 Jahren begeistert das etas ander Openair seine besucher und ist regelmässig Ausverkauft.\n\nDiesen Spirit wollten wir als Webseite umsetzen. So entstand die Idee, der Webseite eine Bühne zu geben.\n\n![startseite openair am bielersee](openair_am_bielersee.png)\n\nSo sieht das Openair in echt aus!\n\n![Openair bei Nacht](openair_nacht.jpg)\n"
+            "content": "\n# Openair am Bielersee\n\nDie etwas andere Webseite - für das etwas andere Openair.\n\nDas Openair am Bielersee ist bewusst anders:\n\n- Bühne aus Holz\n- Eigentlich alles aus Holz\n- Keine Sponsoren\n- Familiäre Atmosphäre\n\nSeit über 30 Jahren begeistert das etwas andere Openair seine Besucher und ist regelmässig ausverkauft.\n\nDiesen Spirit wollten wir als Webseite umsetzen. So entstand die Idee, der Webseite eine Bühne zu geben.\n\n![startseite openair am bielersee](openair_am_bielersee.png)\n\nSo sieht das Openair in echt aus!\n\n![Openair bei Nacht](openair_nacht.jpg)\n"
           }
         }
       },
@@ -587,7 +587,7 @@
                 "link": "https://www.teletext.ch"
               }
             },
-            "content": "\n# Teletext - Eine Erfolgsgeschichte\n\nAls der Teletext 1984 in der Schweiz in Betrieb genommen wurde, war ich gerade mal 1 Jahr alt.\n\nSeither durfte ich bereits 2x bei der Neuentwicklung der Webseite teletext.ch mitwirken.\n\nOb es noch ein 3tes mal geben wird? Es wäre mir eine Ehre ;)\n\n![webseite teletext.ch](txt.png)\n"
+            "content": "\n# Teletext - Eine Erfolgsgeschichte\n\nAls der Teletext 1984 in der Schweiz in Betrieb genommen wurde, war ich gerade mal 1 Jahr alt.\n\nSeither durfte ich bereits 2x bei der Neuentwicklung der Webseite teletext.ch mitwirken.\n\nOb es noch ein 3. Mal geben wird? Es wäre mir eine Ehre ;)\n\n![webseite teletext.ch](txt.png)\n"
           }
         }
       }

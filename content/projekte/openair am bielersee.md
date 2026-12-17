@@ -27,12 +27,12 @@ Die etwas andere Webseite - für das etwas andere Openair.
 
 Das Openair am Bielersee ist bewusst anders:
 
-- Bühne aus Holze
+- Bühne aus Holz
 - Eigentlich alles aus Holz
 - Keine Sponsoren
 - Familiäre Atmosphäre
 
-Seit über 30 Jahren begeistert das etas ander Openair seine besucher und ist regelmässig Ausverkauft.
+Seit über 30 Jahren begeistert das etwas andere Openair seine Besucher und ist regelmässig ausverkauft.
 
 Diesen Spirit wollten wir als Webseite umsetzen. So entstand die Idee, der Webseite eine Bühne zu geben.
 

@@ -30,6 +30,6 @@ Dabei sollte die technische DNA der Firma auf der Webseite sichtbar sein.
 
 ![Startseite AGFAR AG](agfar.png)
 
-Als grösste Schwierigkeit erwies sich, die vielen Komplexen Inhalte auf der Webseite so zu strukturieren, dass sie zum einen gefunden, aber auch verstanden werden.
+Als grösste Schwierigkeit erwies sich, die vielen komplexen Inhalte auf der Webseite so zu strukturieren, dass sie zum einen gefunden, aber auch verstanden werden.
 
-![Pink Lady - Die Agfar-Juckebox](<pink lady.png>)
+![Pink Lady - Die Agfar-Jukebox](<pink lady.png>)

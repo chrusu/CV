@@ -23,7 +23,7 @@ cta:
 
 # Openair am Bielersee
 
-The somewhat different website - for the somewhat different openair festival.
+The somewhat different website - for the somewhat different open-air festival.
 
 The Openair am Bielersee is deliberately different:
 
@@ -32,12 +32,12 @@ The Openair am Bielersee is deliberately different:
 - No sponsors
 - Family atmosphere
 
-For over 30 years, this somewhat different openair has thrilled its visitors and is regularly sold out.
+For over 30 years, this somewhat different open-air festival has thrilled its visitors and is regularly sold out.
 
 We wanted to implement this spirit as a website. Thus the idea was born to give the website a stage.
 
 ![homepage openair am bielersee](openair_am_bielersee.png)
 
-This is what the openair looks like in real life!
+This is what the open-air festival looks like in real life!
 
 ![Openair at night](openair_nacht.jpg)

@@ -26,6 +26,6 @@ Als der Teletext 1984 in der Schweiz in Betrieb genommen wurde, war ich gerade m
 
 Seither durfte ich bereits 2x bei der Neuentwicklung der Webseite teletext.ch mitwirken.
 
-Ob es noch ein 3tes mal geben wird? Es wäre mir eine Ehre ;)
+Ob es noch ein 3. Mal geben wird? Es wäre mir eine Ehre ;)
 
 ![webseite teletext.ch](txt.png)
