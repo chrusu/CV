@@ -1,7 +1,7 @@
 ---
 outdoor: 
   - 🎿 backcountry skiing
-  - 🛶 white-water-kajak
+  - 🛶 white-water-kayak
   - ⛰️ hiking
   - 🏕️ camping
   - etc.
