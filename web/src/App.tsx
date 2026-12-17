@@ -3,15 +3,34 @@ import { Sidebar } from './components/Sidebar';
 import { Content } from './components/Content';
 import { ThemeSwitcher } from './components/ThemeSwitcher';
 import { LanguageSwitcher } from './components/LanguageSwitcher';
+import { PrintView } from './components/PrintView';
 import contentData from './data/content.json';
 import type { ContentNode, FileNode } from './types';
-import { Menu, X, ArrowUp, ArrowDown, CornerDownLeft } from 'lucide-react';
+import { Menu, X, ArrowUp, ArrowDown, CornerDownLeft, Printer } from 'lucide-react';
 
 function App() {
   const [data, setData] = useState<ContentNode[]>([]);
   const [selectedFile, setSelectedFile] = useState<FileNode | null>(null);
   const [isSidebarOpen, setIsSidebarOpen] = useState(true);
   const [isMobile, setIsMobile] = useState(false);
+  // The print view is mounted once the page has loaded, so its images are
+  // fetched in the background and don't slow down the first paint.
+  const [isPrintViewMounted, setIsPrintViewMounted] = useState(false);
+
+  useEffect(() => {
+    const mount = () => setIsPrintViewMounted(true);
+    if (document.readyState === 'complete') {
+      mount();
+    } else {
+      window.addEventListener('load', mount);
+    }
+    // Safety net if someone prints before the page has finished loading
+    window.addEventListener('beforeprint', mount);
+    return () => {
+      window.removeEventListener('load', mount);
+      window.removeEventListener('beforeprint', mount);
+    };
+  }, []);
   
   // New state for keyboard navigation
   const [expandedPaths, setExpandedPaths] = useState<Set<string>>(new Set());
@@ -149,8 +168,9 @@ function App() {
   }, [getVisibleNodes, focusedPath, isMobile, isSidebarOpen]);
 
   return (
+    <>
     <div 
-        className="h-screen w-full overflow-hidden transition-colors duration-300"
+        className="screen-only h-screen w-full overflow-hidden transition-colors duration-300"
         style={{ background: 'var(--bg-image)', backgroundAttachment: 'fixed', backgroundSize: 'cover' }}
     >
       <div className="flex flex-col h-full text-text-body font-mono p-2 pt-8 md:p-6 box-border max-w-[1200px] mx-auto w-full">
@@ -248,12 +268,22 @@ function App() {
             </div>
           </div>
           <div className="flex items-center gap-2">
+            <button
+                onClick={() => window.print()}
+                className="flex items-center gap-1.5 border border-ui-border-ui rounded-md px-2 py-1.5 text-sm text-ui-highlight bg-bg-primary/50 backdrop-blur-sm hover:opacity-80 transition-opacity"
+                title="print / save as PDF"
+            >
+                <Printer size={14} />
+                <span>pdf</span>
+            </button>
             <LanguageSwitcher />
             <ThemeSwitcher />
           </div>
         </div>
       </div>
     </div>
+    {isPrintViewMounted && <PrintView nodes={data} />}
+    </>
   );
 }
 
